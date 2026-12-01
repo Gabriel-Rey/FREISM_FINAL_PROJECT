@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MotoGuard: Smart Motorcycle Motion Detection and Remote Brake Lighting System</title>
+<meta name="description" content="MotoGuard combines automatic brake lighting, anti-theft motion detection, cloud connectivity and remote Android alerts.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo"><span class="dot"></span> MOTOGUARD</a>
+    <ul>
+      <li><a href="#demo">Live Demo</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#team">Group Members</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="course">
+      <div class="code">82235 - FREE ELECTIVE 4</div>
+      <div class="sec">FREISM - 4B</div>
+      <div class="gm">GROUP MEMBERS &#9660;</div>
+    </div>
+    <h1>Moto<span>Guard</span></h1>
+    <p class="sub"><strong>Smart Motorcycle Motion Detection and Remote Brake Lighting System</strong><br>
+      Road safety while you ride. Anti-theft protection while you park.</p>
+    <div class="btns">
+      <a class="btn primary" href="#demo">Try the Demo</a>
+      <a class="btn ghost" href="#team">Meet the Team</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap reveal">
+    <span class="tag">ABOUT THE PROJECT</span>
+    <h2>One system. Two jobs.</h2>
+    <p class="lead">
+      MotoGuard is a smart motorcycle safety and security system designed to provide both road safety and anti-theft protection.
+      While riding, it detects changes in motion and deceleration to automatically activate a smart brake or warning light, alerting
+      vehicles and other road users behind the motorcycle when the rider slows down or stops. When parked, MotoGuard switches to
+      security mode and uses a motion sensor to detect unauthorized movement, vibration, or possible theft attempts. If something
+      suspicious is detected, an alert is sent through cloud storage to a connected Android device so the owner can monitor the
+      motorcycle remotely.
+    </p>
+  </div>
+</section>
+
+<section id="demo" style="padding-top:0">
+  <div class="wrap reveal">
+    <span class="tag">INTERACTIVE DEMO</span>
+    <h2>See both modes in action</h2>
+    <p class="lead">Switch modes and press the buttons to simulate what MotoGuard does.</p>
+    <div class="demo">
+      <div class="tabs">
+        <div class="tab active" data-mode="ride">&#127949; Ride Mode</div>
+        <div class="tab" data-mode="park">&#128274; Park Mode</div>
+      </div>
+      <div class="stage">
+        <div class="scene">
+          <div class="alertbox" id="status">Ride mode: cruising at steady speed</div>
+          <div class="lamp" id="lamp"></div>
+          <div class="bike">&#127949;&#65039;</div>
+          <div class="road"></div>
+        </div>
+        <div class="panel">
+          <div id="ridePanel">
+            <h3>Automatic brake lighting</h3>
+            <p>The motion sensor detects deceleration and turns on the warning light without the rider touching anything extra.</p>
+            <div class="ctrl">
+              <button id="btnDecel">Rider slows down</button>
+              <button id="btnCruise">Back to cruising</button>
+            </div>
+          </div>
+          <div id="parkPanel" class="hidden">
+            <h3>Anti-theft security mode</h3>
+            <p>Parked and armed. Any unauthorized movement or vibration triggers an alert to the owner's Android device through the cloud.</p>
+            <div class="ctrl">
+              <button id="btnTamper">Someone bumps the bike</button>
+              <button id="btnReset">Reset / disarm alert</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap reveal">
+    <span class="tag">FEATURES</span>
+    <h2>Built for riders</h2>
+    <p class="lead">Motion detection, automatic brake lighting, cloud connectivity and remote alerts in one practical package.</p>
+    <div class="grid">
+      <div class="card"><div class="ic">&#128680;</div><h3>Smart Brake Light</h3><p>Activates automatically when deceleration is detected, warning drivers behind you.</p></div>
+      <div class="card"><div class="ic">&#128225;</div><h3>Motion Detection</h3><p>Tracks changes in motorcycle motion while riding and detects vibration while parked.</p></div>
+      <div class="card"><div class="ic">&#128737;&#65039;</div><h3>Anti-Theft Mode</h3><p>Switches to security mode when parked and flags unauthorized movement or theft attempts.</p></div>
+      <div class="card"><div class="ic">&#9729;&#65039;</div><h3>Cloud Connectivity</h3><p>Events are stored in the cloud so data and alerts are available anywhere.</p></div>
+      <div class="card"><div class="ic">&#128241;</div><h3>Remote Android Alerts</h3><p>The owner gets notified on a connected Android device and can monitor remotely.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="padding-top:0">
+  <div class="wrap reveal">
+    <span class="tag">HOW IT WORKS</span>
+    <h2>From movement to message</h2>
+    <p class="lead">A simple pipeline connects the motorcycle to the owner's phone.</p>
+    <div class="flow">
+      <div class="node">&#127949;&#65039;<b>Motion Sensor</b><small>Detects motion, deceleration and vibration</small></div>
+      <div class="arrow">&#10140;</div>
+      <div class="node">&#129504;<b>Controller</b><small>Decides: brake light or security alert</small></div>
+      <div class="arrow">&#10140;</div>
+      <div class="node">&#9729;&#65039;<b>Cloud Storage</b><small>Stores events and alerts</small></div>
+      <div class="arrow">&#10140;</div>
+      <div class="node">&#128241;<b>Android App</b><small>Owner monitors remotely</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="team" class="team">
+  <div class="wrap reveal">
+    <span class="tag">82235 - FREE ELECTIVE 4 &bull; FREISM - 4B</span>
+    <h2>GROUP MEMBERS</h2>
+    <p class="lead">The people behind MotoGuard.</p>
+    <div class="members">
+      <div class="member">
+        <img src="Arv.png" alt="Member 1" onerror="fallback(this,'M1')">
+        <div class="num">MEMBER 1</div><h3>John Mari Arvee J. Pontillas</h3>
+      </div>
+      <div class="member">
+        <img src="gab.png" alt="Member 2" onerror="fallback(this,'M2')">
+        <div class="num">MEMBER 2</div><h3>Gabriel G. Reyes</h3>
+      </div>
+      <div class="member">
+        <img src="arie.png" alt="Member 3" onerror="fallback(this,'M3')">
+        <div class="num">MEMBER 3</div><h3>Arie Frans Barrios</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>82235 - FREE ELECTIVE 4</b> &bull; <b>FREISM - 4B</b><br>
+    MotoGuard: Smart Motorcycle Motion Detection and Remote Brake Lighting System
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
